@@ -3,6 +3,7 @@
 A fast, asynchronous desktop application for searching the [IGDB](https://www.igdb.com/) database, built with **C11** and **Raylib**
 
 <!-- Insert image here -->
+![Game Search Screenshot](docs/screenshot_1.png)
 
 ## Features
 
