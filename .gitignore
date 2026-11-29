@@ -1,0 +1,49 @@
+# ---- Secrets ----
+.env
+.env.local
+
+# ---- CMake Build Directories ----
+build/
+build-*/
+cmake-build-*/
+_deps/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+Makefile
+
+# ---- C/C++ Artifacts ----
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.pdb
+*.ilk
+
+# ---- clangd / Language Servers ----
+compile_commands.json
+.cache/
+.clangd/
+
+# ---- IDEs ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---- macOS Junk ----
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ---- AddressSanitizer / Debugger output ----
+*.log
+*.core
+core.*
