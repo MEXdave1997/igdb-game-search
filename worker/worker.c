@@ -138,6 +138,8 @@ static bool fill_result(igdb_game_list *list, size_t i, app_result *out) {
         snprintf(cover_buf, sizeof cover_buf, "https://images.igdb.com/igdb/image/upload/t_cover_big/%s.jpg", image_id);
         out->cover_url = strdup(cover_buf);
         if (!out->cover_url) return false;
+    } else {
+        printf("DEBUG: No image_id found for game %llu (name=%s)\n", (unsigned long long)out->id, out->name ? out->name : "?");
     }
 
     int ok = 0;
